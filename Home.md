@@ -50,11 +50,3 @@ BT种子嗅探器就是利用了DHT协议得到peer信息后会向他之前查�
 ## 应用
 
 这样你可以得到非常多的种子信息，你可以对其进行索引建立自己的BT种子搜索引擎，建立自己的海盗湾。但你需要注意版权问题和色情资源问题。
-
-## 最后
-
-https://github.com/shiyanhui/dht 这个是Go实现的一个BT种子嗅探器，你可以参照一下其具体实现。
-
-http://bthub.io 是基于上面这个嗅探器写的一个BT种子搜索引擎。
-
-有任何问题可以在这里提问：https://github.com/shiyanhui/dht/issues
