@@ -99,12 +99,4 @@ KRPC的实现你可以参考[这里](https://github.com/shiyanhui/dht/blob/maste
 
 DHT整体就是一张哈希表，首先我们本身是里边的一个节点，我们向别人发送krpc find_node或get_peers消息，就是在对这个哈希表执行get(key)操作。向别人发送announce_peer消息，就是在对这个哈希表执行set(key, val)操作。
 
-## 最后
-
-[https://github.com/shiyanhui/dht](https://github.com/shiyanhui/dht) 完整代码在这里，喜欢这篇文章的话就到github上给个Star呗 :)
-
-[http://bthub.io](http://bthub.io/) 是基于上面这个嗅探器写的一个BT种子搜索引擎。
-
-有任何问题可以在这里提问：[https://github.com/shiyanhui/dht/issues](https://github.com/shiyanhui/dht/issues)
-
 OK，今天就说到这里，关于怎么样下载，我们下篇再说。
